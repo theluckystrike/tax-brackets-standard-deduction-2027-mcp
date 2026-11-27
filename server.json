@@ -3,11 +3,12 @@
   "name": "io.github.theluckystrike/tax-brackets-standard-deduction-2027-mcp",
   "title": "2027 Tax Brackets and Standard Deduction MCP",
   "description": "2027 federal income tax brackets and standard deduction from IRS Rev. Proc. 2026-35.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/tax-brackets-standard-deduction-2027-mcp",
     "source": "github"
   },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/tax-brackets-standard-deduction-2027-mcp/",
   "remotes": [
     {
       "type": "streamable-http",
